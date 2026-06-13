@@ -1,0 +1,8 @@
+{
+  "name": "Bullet Rogue v2",
+  "description": "Un juego de supervivencia ágil estilo Vampire Survivors con controles táctiles, hordas de enemigos emoji en crecimiento y mejoras de habilidades aleatorias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
